@@ -1519,20 +1519,33 @@ footer strong { color: var(--cyan); }
   <div class="event-carousel reveal" id="eventCarousel">
     <div class="event-track" id="eventTrack">
 
-      <!-- Slide 1 -->
+      <!-- Slide 1 (2026) -->
       <div class="event-slide">
         <div class="event-card">
-          <div class="event-img-wrap"><img src="pic8.png" alt="CTRL+FIX"></div>
+          <div class="event-img-wrap"><img src="pic12.jpg" alt="Adobe University Hackathon"></div>
           <div class="event-info">
-            <span class="event-type">Coding Event</span>
-            <h3>CTRL+FIX</h3>
-            <p>Debugged and patched broken programs against the clock. Our team finished in the <strong>Top 5</strong>.</p>
-            <span class="event-date">2025</span>
+            <span class="event-type">Hackathon</span>
+            <h3>Adobe University Hackathon</h3>
+            <p>Participated in the <strong>Adobe University Hackathon</strong> organised by Adobe.</p>
+            <span class="event-date">2026</span>
           </div>
         </div>
       </div>
 
-      <!-- Slide 2 -->
+      <!-- Slide 2 (2026) -->
+      <div class="event-slide">
+        <div class="event-card">
+          <div class="event-img-wrap"><img src="pic10.png" alt="Quantathon"></div>
+          <div class="event-info">
+            <span class="event-type">Coding Event</span>
+            <h3>Quantathon</h3>
+            <p>Secured <strong>36th place</strong> out of <strong>1800 participants</strong> in Quantathon conducted by <strong>Shaastra, IIT Madras</strong>.</p>
+            <span class="event-date">2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 (2025) -->
       <div class="event-slide">
         <div class="event-card">
           <div class="event-img-wrap"><img src="pic9.png" alt="Hacktrix"></div>
@@ -1545,20 +1558,20 @@ footer strong { color: var(--cyan); }
         </div>
       </div>
 
-      <!-- Slide 3 -->
+      <!-- Slide 4 (2025) -->
       <div class="event-slide">
         <div class="event-card">
-          <div class="event-img-wrap"><img src="pic10.png" alt="Techsaavy Hackathon"></div>
+          <div class="event-img-wrap"><img src="pic8.png" alt="CTRL+FIX"></div>
           <div class="event-info">
-            <span class="event-type">Hackathon</span>
-            <h3>Techsaavy Hackathon</h3>
-            <p>Teamed up to design and build a solution during a hackathon that pulled in students from colleges across the region.</p>
+            <span class="event-type">Coding Event</span>
+            <h3>CTRL+FIX</h3>
+            <p>Debugged and patched broken programs against the clock. Our team finished in the <strong>Top 5</strong>.</p>
             <span class="event-date">2025</span>
           </div>
         </div>
       </div>
 
-      <!-- Slide 4 -->
+      <!-- Slide 5 (2025) -->
       <div class="event-slide">
         <div class="event-card">
           <div class="event-img-wrap"><img src="pic11.png" alt="HP Hackathon"></div>
@@ -1566,19 +1579,6 @@ footer strong { color: var(--cyan); }
             <span class="event-type">Hackathon</span>
             <h3>HP Hackathon</h3>
             <p>Made it to <strong>Round 2</strong> working with a team to tackle a genuine <strong>real-world problem</strong>.</p>
-            <span class="event-date">2025</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 5 -->
-      <div class="event-slide">
-        <div class="event-card">
-          <div class="event-img-wrap"><img src="pic12.png" alt="Adobe India Hackathon"></div>
-          <div class="event-info">
-            <span class="event-type">Hackathon</span>
-            <h3>Adobe India Hackathon</h3>
-            <p>Made it through <strong>Round 1</strong>, putting technical skills to work on a real-world problem.</p>
             <span class="event-date">2025</span>
           </div>
         </div>
@@ -2012,7 +2012,7 @@ typeEffect();
   const prevBtn = document.getElementById('evPrev');
   const nextBtn = document.getElementById('evNext');
   const total   = slides.length;
-  let cur = 0, autoTimer;
+  let cur = 0;
 
   /* build dots */
   slides.forEach((_,i)=>{
@@ -2030,7 +2030,6 @@ typeEffect();
     track.style.transform = `translateX(-${cur*100}%)`;
     dotsWrap.querySelectorAll('.carousel-dot').forEach((d,i)=>d.classList.toggle('active',i===cur));
     setTimeout(()=>{ slides[cur].querySelector('.event-card').style.opacity='1'; },50);
-    resetAuto();
   }
 
   /* fade setup */
@@ -2048,14 +2047,6 @@ typeEffect();
     if(e.key==='ArrowLeft') goTo(cur-1);
     if(e.key==='ArrowRight') goTo(cur+1);
   });
-
-  function startAuto(){ autoTimer = setInterval(()=>goTo(cur+1), 4500); }
-  function resetAuto(){ clearInterval(autoTimer); startAuto(); }
-  startAuto();
-
-  const carousel = document.getElementById('eventCarousel');
-  carousel.addEventListener('mouseenter',()=>clearInterval(autoTimer));
-  carousel.addEventListener('mouseleave',()=>startAuto());
 })();
 
 /* ---- Timeline scroll progress ---- */
