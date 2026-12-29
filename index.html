@@ -1076,16 +1076,15 @@ footer strong { color: var(--cyan); }
    RESPONSIVE (basic)
 ============================================================ */
 @media (max-width: 900px) {
-  .home { flex-direction: column-reverse; text-align: center; padding-top: 140px; }
+  .home { flex-direction: column-reverse; text-align: center; padding-top: 120px; }
   .home-text p { margin: 0 auto; }
   .social-icons { justify-content: center; }
   .about-inner { flex-direction: column; text-align: center; gap: 40px; }
   .portfolio-grid { grid-template-columns: 1fr; }
   .event-row { flex-direction: column; }
   .event-row img { width: 100%; height: 200px; }
-  .achievement-grid { flex-direction: column; align-items: center; gap: 30px; }
-  .achievement-card:nth-child(1), .achievement-card:nth-child(2) { transform: none; }
-  nav { display: none; }
+  .achievement-grid { grid-template-columns: minmax(0, 340px); gap: 30px; }
+  .achievement-card:nth-child(odd), .achievement-card:nth-child(even) { transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1633,8 +1632,8 @@ footer strong { color: var(--cyan); }
         </div>
         <p>Built a mental health companion chatbot in Python and Streamlit for conversational wellness support.</p>
         <ul>
-          <li>Added sentiment-based responses, mood tracking, wellness tips, affirmations, and stress-relief suggestions.</li>
-          <li>Built 7+ features into the app, including AI chat, guided breathing exercises, mood tracking, and personalized insights.</li>
+          <li>Added sentiment-based responses, mood tracking, wellness tips, affirmations and stress-relief suggestions.</li>
+          <li>Built 7+ features into the app, including AI chat, guided breathing exercises, mood tracking and personalized insights.</li>
           <li>Built a dashboard where users could see their mood history and wellness streaks over time.</li>
           <li>Grew the platform to handle 100+ user interactions with accessible self-care resources built in.</li>
         </ul>
@@ -1678,7 +1677,7 @@ footer strong { color: var(--cyan); }
         <p>Built a mental health companion chatbot tied to UN Sustainable Development Goal 3 (Good Health and Well-Being).</p>
         <ul>
           <li>Built a digital wellness platform that made mental health support more accessible through conversational AI and self-care resources.</li>
-          <li>Added mood tracking, guided activities, affirmations, and stress-management support to the app.</li>
+          <li>Added mood tracking, guided activities, affirmations and stress-management support to the app.</li>
           <li>Used AI to make wellness assistance more approachable and easier for people to actually use.</li>
           <li>Explored what responsible AI could look like for health and accessibility as part of a broader sustainability initiative.</li>
         </ul>
@@ -1699,9 +1698,9 @@ footer strong { color: var(--cyan); }
         </div>
         <p>Went through the Pragati: Path to Future (Cohort 7) program by Infosys Springboard, focused on technical and professional skills.</p>
         <ul>
-          <li>Put in 48+ hours across 5 areas: Python, AI, NLP, Deep Learning, and Prompt Engineering.</li>
+          <li>Put in 48+ hours across 5 areas: Python, AI, NLP, Deep Learning and Prompt Engineering.</li>
           <li>Worked through hands-on sessions covering practical applications of AI.</li>
-          <li>Sat in on career-focused sessions covering communication, resume building, and interview readiness.</li>
+          <li>Sat in on career-focused sessions covering communication, resume building and interview readiness.</li>
           <li>Built up analytical and problem-solving skills through the practical exercises.</li>
         </ul>
         <span class="cert-link-wrap">
@@ -1720,6 +1719,15 @@ footer strong { color: var(--cyan); }
 
   <div class="cert-grid">
 
+    <!-- Cisco / Easwari — Introduction to Modern AI -->
+    <div class="cert-card reveal">
+      <div class="cert-logo"><i class="fa-solid fa-robot"></i></div>
+      <h4>Introduction to Modern AI</h4>
+      <div class="cert-issuer">Cisco Networking Academy</div>
+      <div class="cert-date">25 APR 2026</div>
+      <a href="Introduction to Modern AI.jpg" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
     <!-- NPTEL — IIoT (Elite + Top 1%) -->
     <div class="cert-card reveal">
       <div class="cert-logo"><i class="fa-solid fa-graduation-cap"></i></div>
@@ -1727,15 +1735,6 @@ footer strong { color: var(--cyan); }
       <div class="cert-issuer">NPTEL Elite - IIT Kharagpur</div>
       <div class="cert-date">JAN – APR 2026 &nbsp;·&nbsp; Score: 90% &nbsp;·&nbsp; Top 1%</div>
       <a href="IIOT.pdf" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-
-    <!-- HackerRank — CSS Basic -->
-    <div class="cert-card reveal">
-      <div class="cert-logo"><i class="fa-solid fa-pen-nib"></i></div>
-      <h4>CSS (Basics)</h4>
-      <div class="cert-issuer">HackerRank</div>
-      <div class="cert-date">23 JUN 2025 </div>
-      <a href="css certificate.pdf" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
     </div>
 
     <!-- Infosys Springboard — Programming using Java -->
@@ -1756,13 +1755,13 @@ footer strong { color: var(--cyan); }
       <a href="UX for Web Developers.jpg" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
     </div>
 
-    <!-- Cisco / Easwari — Introduction to Modern AI -->
+    <!-- HackerRank — CSS Basic -->
     <div class="cert-card reveal">
-      <div class="cert-logo"><i class="fa-solid fa-robot"></i></div>
-      <h4>Introduction to Modern AI</h4>
-      <div class="cert-issuer">Cisco Networking Academy</div>
-      <div class="cert-date">25 APR 2026</div>
-      <a href="Introduction to Modern AI.jpg" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
+      <div class="cert-logo"><i class="fa-solid fa-pen-nib"></i></div>
+      <h4>CSS (Basics)</h4>
+      <div class="cert-issuer">HackerRank</div>
+      <div class="cert-date">23 JUN 2025 </div>
+      <a href="css certificate.pdf" target="_blank">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
     </div>
 
     <!-- MongoDB — Basics for Students -->
@@ -1791,13 +1790,18 @@ footer strong { color: var(--cyan); }
       </div>
       <div class="px-body-1">
         <h3 class="px-title">MediTrack</h3>
-        <p class="px-desc">A pharmaceutical inventory management system I built with 10+ modules, covering stock tracking, expiry monitoring, supplier management, and automated low-stock alerts. The expiry alert system alone cut down manual tracking effort by around 60%. Role-based auth and batch tracking were the trickiest parts to get right.</p>
+        <p class="px-desc">A pharmaceutical inventory management system I built with 10+ modules, covering stock tracking, expiry monitoring, supplier management and automated low-stock alerts. The expiry alert system alone cut down manual tracking effort by around 60%. Role-based auth and batch tracking were the trickiest parts to get right.</p>
         <div class="px-tags">
           <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SQLite</span><span>EmailJS</span><span>SheetJS</span>
         </div>
-        <a href="https://divyadharshini-s-16.github.io/MediTrack-final/" target="_blank" class="px-link px-link-1">
-          <i class="fa-solid fa-link"></i> Live Demo <i class="fa-solid fa-arrow-right"></i>
-        </a>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="https://github.com/DIVYADHARSHINI-S-16/MediTrack-final" target="_blank" class="px-link px-link-1">
+            <i class="fa-brands fa-github"></i> Source Code <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://divyadharshini-s-16.github.io/MediTrack-final/" target="_blank" class="px-link px-link-1">
+            <i class="fa-solid fa-link"></i> Live Demo <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -1807,7 +1811,7 @@ footer strong { color: var(--cyan); }
     <div class="px-2 reveal">
       <div class="px-body-2">
         <h3 class="px-title">Recipe Hub</h3>
-        <p class="px-desc">Full-stack recipe platform built with the MERN stack, where users can add, browse, search, filter by category, and save favourites. I wrote 10+ RESTful APIs from scratch and handled JWT auth myself. The real challenge was getting search and category filtering to work smoothly together without hammering the DB on every keystroke.</p>
+        <p class="px-desc">Full-stack recipe platform built with the MERN stack, where users can add, browse, search, filter by category and save favourites. I wrote 10+ RESTful APIs from scratch and handled JWT auth myself. The real challenge was getting search and category filtering to work smoothly together without hammering the DB on every keystroke.</p>
         <div class="px-tags">
           <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>REST API</span>
         </div>
@@ -1874,6 +1878,7 @@ footer strong { color: var(--cyan); }
   overlay?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', e => { if(e.key === 'Escape' && overlay?.classList.contains('open')) setMenu(false); });
 })();
+
 /* ---- Particle canvas ---- */
 (function(){
   const canvas = document.getElementById('bg-canvas');
@@ -1925,44 +1930,6 @@ footer strong { color: var(--cyan); }
   draw();
 })();
 
-/* ---- Crosshair cursor ---- */
-(function(){
-  const ch = document.getElementById('crosshair');
-  let cx = window.innerWidth/2, cy = window.innerHeight/2;
-  let tx = cx, ty = cy;
-  let raf;
-
-  document.addEventListener('mousemove', e => {
-    tx = e.clientX; ty = e.clientY;
-    ch.style.opacity = 1;
-  });
-  document.addEventListener('mouseleave', () => { ch.style.opacity = 0; });
-
-  /* smooth lag follow */
-  function loop() {
-    cx += (tx - cx) * 0.18;
-    cy += (ty - cy) * 0.18;
-    ch.style.left = cx + 'px';
-    ch.style.top  = cy + 'px';
-    raf = requestAnimationFrame(loop);
-  }
-  loop();
-
-  /* hover state on interactive elements */
-  document.querySelectorAll('a, button, .skill-word, .skills-filter-btn, .mag-story, .cert-card, .timeline-card, .achievement-card, input, textarea').forEach(el => {
-    el.addEventListener('mouseenter', () => ch.classList.add('hovered'));
-    el.addEventListener('mouseleave', () => ch.classList.remove('hovered'));
-  });
-
-  /* click pulse */
-  document.addEventListener('mousedown', () => {
-    ch.style.transform = 'translate(-50%,-50%) scale(0.75)';
-  });
-  document.addEventListener('mouseup', () => {
-    ch.style.transform = 'translate(-50%,-50%) scale(1)';
-  });
-})();
-
 /* ---- Scroll reveal ---- */
 const observer = new IntersectionObserver(entries=>{
   entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
@@ -1987,8 +1954,6 @@ window.addEventListener('scroll',()=>{
     }
   });
 });
-
-/* ---- Home image is now fixed (single picture, no auto-slide) ---- */
 
 /* ---- Typewriter ---- */
 const professions=['Software Engineer','Full Stack Developer','UI/UX Designer'];
@@ -2115,13 +2080,7 @@ typeEffect();
   const grid = document.getElementById('skillsGrid');
   if(!grid) return;
   const rows    = Array.from(grid.querySelectorAll('.skill-row'));
-  const words   = Array.from(grid.querySelectorAll('.skill-word'));
   const catBtns = document.querySelectorAll('.skills-filter-btn');
-
-  words.forEach(w => {
-    w.addEventListener('mouseenter', () => document.getElementById('crosshair')?.classList.add('hovered'));
-    w.addEventListener('mouseleave', () => document.getElementById('crosshair')?.classList.remove('hovered'));
-  });
 
   catBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -2138,16 +2097,6 @@ typeEffect();
 function confirmCall(){
   if(confirm('Do you want to call Divyadharshini?')) window.location.href='tel:6380645464';
 }
-
-/* ---- Scroll progress bar ---- */
-(function(){
-  const bar = document.getElementById('scroll-bar');
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY;
-    const total    = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.width = (scrolled / total * 100) + '%';
-  }, { passive: true });
-})();
 
 /* ---- Project cards: laser scanline + parallax ---- */
 (function(){
