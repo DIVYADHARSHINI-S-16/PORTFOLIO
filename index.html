@@ -581,13 +581,14 @@ section {
    ACHIEVEMENTS
 ============================================================ */
 .achievement-grid {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 340px);
   justify-content: center;
-  gap: 60px;
-  flex-wrap: wrap;
+  gap: 48px;
+  margin: 0 auto;
 }
 .achievement-card {
-  width: 280px;
+  width: 100%;
   background: var(--surface);
   border-radius: 18px;
   padding: 14px 14px 22px;
@@ -605,10 +606,10 @@ section {
   background: linear-gradient(90deg, var(--cyan), transparent);
   border-radius: 3px;
 }
-.achievement-card:nth-child(1) { transform: rotate(-2.5deg); }
-.achievement-card:nth-child(2) { transform: rotate(2.5deg); }
+.achievement-card:nth-child(odd) { transform: rotate(-2deg); }
+.achievement-card:nth-child(even) { transform: rotate(2deg); }
 .achievement-card:hover { transform: rotate(0deg) translateY(-12px); border-color: var(--cyan); box-shadow: 0 0 35px var(--cyan-glow); }
-.achievement-card img { width:100%; height:220px; object-fit:cover; border-radius:12px; }
+.achievement-card img { width:100%; height:210px; object-fit:cover; object-position:center top; border-radius:12px; }
 .achievement-card h4 { font-family:var(--ff-head); font-size:16px; font-weight:600; margin:14px 0 6px; text-align:center; color:var(--cyan); }
 .achievement-card p { color:var(--muted); font-size:13px; text-align:center; line-height:1.55; }
 
@@ -1496,6 +1497,16 @@ footer strong { color: var(--cyan); }
       <img src="pic7.jpg" alt="Quizto Bash">
       <h4>Quizto Bash</h4>
       <p>Secured 1st place in a UI/UX design competition at New Prince Shri Bhavani College of Engineering.</p>
+    </div>
+    <div class="achievement-card reveal">
+      <img src="pic20.jpg" alt="UXify">
+      <h4>UXify</h4>
+      <p>Secured Runner-Up position in a UI/UX design competition at I-TEKRON&rsquo;26, New Prince Shri Bhavani College of Engineering &amp; Technology, competing against 25+ teams.</p>
+    </div>
+    <div class="achievement-card reveal">
+      <img src="pic21.jpg" alt="Prompt Battle, Crack the Code and Prompt Heist">
+      <h4>Prompt Battle, Crack the Code &amp; Prompt Heist</h4>
+      <p>Secured 1st place in Prompt Battle, 1st place in Crack the Code and 3rd place in Prompt Heist at Anand Institute of Higher Technology.</p>
     </div>
   </div>
 </section>
